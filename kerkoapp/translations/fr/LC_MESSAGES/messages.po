@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KerkoApp 0.9\n"
 "Report-Msgid-Bugs-To: kerko@whiskyechobravo.com\n"
-"POT-Creation-Date: 2023-05-12 16:40-0400\n"
+"POT-Creation-Date: 2026-09-15 12:31+0000\n"
 "PO-Revision-Date: 2023-05-12 16:41-0400\n"
 "Last-Translator: David Lesieur <kerko@whiskyechobravo.com>\n"
 "Language: fr\n"
@@ -16,11 +16,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.12.1\n"
-
-#: kerkoapp/config.py:38
-msgid "Kerko App"
-msgstr "Kerko App"
+"Generated-By: Babel 2.17.0\n"
 
 #: kerkoapp/templates/kerkoapp/400.html.jinja2:1
 msgid "Bad request"
@@ -47,7 +43,8 @@ msgid "Page not found"
 msgstr "Page introuvable"
 
 #: kerkoapp/templates/kerkoapp/404.html.jinja2:5
-msgid "The required page does not exists or has moved."
+#, fuzzy
+msgid "The required page does not exist or has moved."
 msgstr "La page demandée n’existe pas ou a changé d’adresse."
 
 #: kerkoapp/templates/kerkoapp/404.html.jinja2:6
@@ -80,3 +77,7 @@ msgstr "Service indisponible"
 #: kerkoapp/templates/kerkoapp/503.html.jinja2:5
 msgid "The service is temporarily unavailable. Please try again later."
 msgstr "Le service est temporairement indisponible. Veuillez réessayer plus tard."
+
+#~ msgid "Kerko App"
+#~ msgstr "Kerko App"
+
