@@ -1,7 +1,7 @@
 # KerkoApp
 
-**DEPRECATED. This project is no longer maintained. Starting with [Kerko]
-1.4.x, please consider using the built-in application instead.**
+**DEPRECATED. This project is no longer maintained. Starting with version 1.4.x,
+please consider using [Kerko]'s built-in application instead.**
 
 [KerkoApp] is a web application that uses [Kerko] to provide a user-friendly
 search and browsing interface for sharing a bibliography managed with the
